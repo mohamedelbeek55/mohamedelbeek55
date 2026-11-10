@@ -6,17 +6,20 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0B0B,100:1E1E1E&height=190&section=header&text=Mohamed%20Elbeek&fontSize=46&fontColor=C6F000&fontAlignY=38&desc=Backend%20Developer%20%7C%20Node.js%20%7C%20NestJS&descSize=17&descAlignY=61&descColor=E5E7EB" width="100%" alt="Mohamed Elbeek — Backend Developer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0B0B,100:1E1E1E&height=200&section=header&text=Mohamed%20Elbeek&fontSize=48&fontColor=C6F000&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20React%20%C2%B7%20Next.js%20%C2%B7%20Angular%20%C2%B7%20NestJS&descSize=18&descAlignY=58&descColor=E5E7EB" width="100%" alt="Mohamed Elbeek — Full Stack Developer" />
 
-<a href="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=900&color=C6F000&center=true&vCenter=true&width=650&lines=Building+reliable+backend+systems;Designing+RESTful+APIs;Focused+on+Node.js+%26+NestJS;Always+learning%2C+always+building" target="_blank">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=900&color=C6F000&center=true&vCenter=true&width=650&lines=Building+reliable+backend+systems;Designing+RESTful+APIs;Focused+on+Node.js+%26+NestJS;Always+learning%2C+always+building" alt="Typing introduction" />
+<a href="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=900&color=C6F000&center=true&vCenter=true&width=700&lines=Full+Stack+Developer+%F0%9F%9A%80;React+%C2%B7+Next.js+%C2%B7+Angular+%C2%B7+NestJS;Building+end-to-end+web+applications;Clean+Architecture+%26+Scalable+APIs;Always+learning%2C+always+shipping" target="_blank">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=900&color=C6F000&center=true&vCenter=true&width=700&lines=Full+Stack+Developer+%F0%9F%9A%80;React+%C2%B7+Next.js+%C2%B7+Angular+%C2%B7+NestJS;Building+end-to-end+web+applications;Clean+Architecture+%26+Scalable+APIs;Always+learning%2C+always+shipping" alt="Typing introduction" />
 </a>
 
 <p>
+  <a href="mailto:mohamed.elbeek88@gmail.com"><img src="https://img.shields.io/badge/Email-mohamed.elbeek88-1E1E1E?style=for-the-badge&logo=gmail&logoColor=C6F000" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/mohamed-elbeek-9b81a230b/"><img src="https://img.shields.io/badge/LinkedIn-Mohamed%20Elbeek-1E1E1E?style=for-the-badge&logo=linkedin&logoColor=C6F000" alt="LinkedIn" /></a>
   <a href="https://github.com/mohamedelbeek55"><img src="https://img.shields.io/badge/GitHub-mohamedelbeek55-1E1E1E?style=for-the-badge&logo=github&logoColor=C6F000" alt="GitHub" /></a>
   <a href="https://portfolio-alpha-liard-14.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-1E1E1E?style=for-the-badge&logo=vercel&logoColor=C6F000" alt="Portfolio" /></a>
-  <img src="https://img.shields.io/badge/Open%20to-Junior%20Backend%20Roles-1E1E1E?style=for-the-badge&labelColor=0B0B0B&color=C6F000" alt="Open to junior backend roles" />
 </p>
+
+<img src="https://img.shields.io/badge/Open%20to-Full%20Stack%20Developer%20Roles-1E1E1E?style=for-the-badge&labelColor=0B0B0B&color=C6F000" alt="Open to Full Stack Developer roles" />
 
 </div>
 
@@ -24,14 +27,16 @@
 
 ## `> whoami`
 
-I'm **Mohamed Elbeek**, a Backend Developer focused on building secure, maintainable, and scalable server-side applications.
+I'm **Mohamed Elbeek**, a Full Stack Developer from **Cairo, Egypt** 🇪🇬  
 
-I work mainly with **Node.js, TypeScript, Express.js, and NestJS**, and enjoy designing RESTful APIs, structuring backend applications, and solving real-world engineering problems.
+I build end-to-end web applications — from **responsive, component-based UIs** to **secure, scalable backend APIs**. I've shipped full-stack projects with **Angular + NestJS**, **Next.js + Supabase**, and **React + Express**, covering everything from pixel-perfect frontends to transactional payment systems.
 
-- 🎯 Focus: Backend Engineering & API Development
-- 🧱 Interested in: Clean Architecture, authentication, database design, and system reliability
-- 🛠️ Building: Practical applications with real workflows and business logic
-- 🤝 Open to: Junior Backend Developer roles and internships
+- 🎯 **Focus:** Full Stack Web Development
+- ⚛️ **Frontend:** React · Next.js · Angular · TypeScript · Tailwind CSS
+- 🛠️ **Backend:** Node.js · NestJS · Express.js · REST APIs · Clean Architecture
+- 🗄️ **Databases:** PostgreSQL · MongoDB · MySQL · SQL Server · Redis
+- 🎓 **Education:** B.Sc. Information Technology — Sinai University (GPA: 3.09/4.0)
+- 🤝 **Open to:** Full Stack Developer roles and opportunities
 
 ---
 
@@ -39,70 +44,128 @@ I work mainly with **Node.js, TypeScript, Express.js, and NestJS**, and enjoy de
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=nodejs,ts,js,nestjs,express,postgres,mongodb,redis,prisma,docker,git,github,postman&perline=7" alt="Technology stack: Node.js, TypeScript, JavaScript, NestJS, Express, PostgreSQL, MongoDB, Redis, Prisma, Docker, Git, GitHub, Postman" />
+### Frontend
+<img src="https://skillicons.dev/icons?i=react,nextjs,angular,ts,js,html,css,tailwind&perline=8" alt="Frontend: React, Next.js, Angular, TypeScript, JavaScript, HTML, CSS, Tailwind" />
+
+### Backend
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,cs,dotnet,python,cpp&perline=7" alt="Backend: Node.js, NestJS, Express, C#, .NET, Python, C++" />
+
+### Databases & DevOps
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis,prisma,docker,git,github,postman&perline=9" alt="Databases & DevOps: PostgreSQL, MongoDB, MySQL, Redis, Prisma, Docker, Git, GitHub, Postman" />
 
 </div>
 
-**Backend:** Node.js · NestJS · Express.js · TypeScript · JavaScript  
-**Databases & ORM:** PostgreSQL · MongoDB · Prisma · Mongoose · Redis  
-**Tools & Practices:** Docker · Git · GitHub Actions · REST APIs · JWT · Swagger/OpenAPI · Jest · Postman
+<details>
+<summary>📋 <b>Full Skills Breakdown</b></summary>
+<br>
+
+| Category | Technologies |
+|---|---|
+| **Frontend** | React.js · Next.js · Angular · TypeScript · JavaScript (ES6+) · HTML5 · CSS3 · Tailwind CSS · Reusable Components · Component Architecture |
+| **Backend** | Node.js · NestJS · Express.js · ASP.NET MVC · REST APIs · Clean Architecture · Repository Pattern |
+| **API & Auth** | JWT (access/refresh tokens) · Google OAuth · RBAC · OTP Email Verification · Rate Limiting |
+| **Databases & ORM** | PostgreSQL · MongoDB · MySQL · SQL Server · Redis · Prisma ORM · Mongoose |
+| **Integrations** | Stripe (PaymentIntents, Webhooks) · Supabase · Cloudinary |
+| **DevOps & Testing** | Docker · GitHub Actions (CI) · Jest · Swagger/OpenAPI 3 |
+| **Other Languages** | C# · C++ · Python · SQL |
+| **Tools** | Git & GitHub (feature-branch / PR workflow) · Postman · VS Code |
+
+</details>
 
 ---
 
 ## `> featured_projects`
 
-### 01 — E-Commerce API · NestJS
+### 🛒 01 — E-Commerce Platform · Full Stack
+> **Angular · NestJS · TypeScript · PostgreSQL · Prisma · Stripe · Docker**
 
-A backend API for an e-commerce platform, built with NestJS, PostgreSQL, Prisma, and Docker, with an emphasis on reliable checkout and secure payment workflows.
+A complete e-commerce platform with an **Angular frontend** (product browsing, cart, checkout, admin dashboard) and a **NestJS backend** with Stripe payment integration.
 
-- Clean Architecture and domain-oriented design
-- JWT access/refresh authentication, refresh-token rotation, and role-based access control
-- Transactional checkout with atomic stock updates to prevent overselling
-- Stripe PaymentIntents, idempotency, and signature-verified webhooks
-- Swagger/OpenAPI documentation and automated tests
+**Frontend:**
+- Product & category browsing, cart, and checkout UI
+- REST API integration with loading/error state handling
+- Deployed on Vercel, connected end-to-end with the backend
+
+**Backend:**
+- Clean Architecture (controllers → services → repositories)
+- JWT access/refresh token rotation, RBAC, email verification, rate limiting
+- Stripe PaymentIntents with idempotency keys and signature-verified webhooks
+- Transactional checkout with atomic stock updates preventing overselling
+- Swagger/OpenAPI 3, Docker, Prisma migrations — deployed on Railway
 
 <p>
-  <a href="https://github.com/mohamedelbeek55/ecommerce-api-nestjs"><img src="https://img.shields.io/badge/Source%20Code-181717?style=flat-square&logo=github&logoColor=white" alt="Source code" /></a>
-  <a href="https://ecommerce-api.hostless.app/api/docs"><img src="https://img.shields.io/badge/Live%20API%20Docs-C6F000?style=flat-square&logo=swagger&logoColor=0B0B0B" alt="Live API documentation" /></a>
-  <a href="https://ecommerce-frontend-nqbt.vercel.app/"><img src="https://img.shields.io/badge/Storefront-1E1E1E?style=flat-square&logo=vercel&logoColor=white" alt="Storefront demo" /></a>
+  <a href="https://ecommerce-frontend-nqbt.vercel.app/"><img src="https://img.shields.io/badge/🔴%20Live%20Demo-C6F000?style=flat-square&logoColor=0B0B0B" alt="Live Demo" /></a>
+  <a href="https://ecommerce-api.hostless.app/api/docs"><img src="https://img.shields.io/badge/📄%20API%20Docs-1E1E1E?style=flat-square&logo=swagger&logoColor=C6F000" alt="API Docs" /></a>
+  <a href="https://github.com/mohamedelbeek55/ecommerce-api-nestjs"><img src="https://img.shields.io/badge/Backend%20Repo-181717?style=flat-square&logo=github&logoColor=white" alt="Backend Repo" /></a>
 </p>
-
-**Stack:** NestJS · TypeScript · PostgreSQL · Prisma · Docker · Stripe · Jest
 
 ---
 
-### 02 — LexaGuide · Legal Assistance Platform
+### 🏠 02 — Sakan Arish · Student Housing Marketplace
+> **Next.js 16 · React 19 · TypeScript · Supabase (PostgreSQL) · Tailwind CSS v4 · Zod**
 
-A legal assistance platform backend that connects clients with lawyers and provides consultation workflows, legal resources, document generation, and chatbot capabilities.
+An Arabic (RTL) student-housing marketplace for Al-Arish university campuses — built with **Next.js 16** and **Supabase**.
 
-- Role-based authentication for users, lawyers, and administrators
-- Lawyer directory, verification workflow, and consultation management
-- Legal templates, document generation, and government-procedure resources
-- File uploads through Cloudinary and a session-based chatbot API
+- **Frontend:** URL-synced filters, normalized Arabic search, touch-swipe gallery, mobile WhatsApp booking bar
+- **Security:** Supabase Auth admin dashboard, PostgreSQL Row-Level Security, Zod-validated Server Actions, honeypot & IP rate limiting
+- **Performance:** Atomic PL/pgSQL approval function with row locks, Canvas WebP image compression (~150–280 KB), dynamic sitemap/robots
 
 <p>
-  <a href="https://github.com/mohamedelbeek55/Graduation-Backend2"><img src="https://img.shields.io/badge/Backend%20Repository-181717?style=flat-square&logo=github&logoColor=white" alt="Backend repository" /></a>
-  <a href="https://github.com/mohamedelbeek55/lexaguide-frontend"><img src="https://img.shields.io/badge/Frontend%20Repository-181717?style=flat-square&logo=github&logoColor=white" alt="Frontend repository" /></a>
+  <a href="https://sakan-arish.vercel.app"><img src="https://img.shields.io/badge/🔴%20Live%20Demo-C6F000?style=flat-square&logoColor=0B0B0B" alt="Live Demo" /></a>
+  <a href="https://github.com/mohamedelbeek55/sakan-arish"><img src="https://img.shields.io/badge/Source%20Code-181717?style=flat-square&logo=github&logoColor=white" alt="Source Code" /></a>
 </p>
-
-**Stack:** Node.js · Express.js · MongoDB · Mongoose · JWT · Cloudinary
 
 ---
 
-### 03 — ToDo Backend API · TypeScript
+### ⚖️ 03 — LexaGuide · Graduation Project (A+)
+> **Node.js · Express.js · MongoDB · Mongoose · JWT · Cloudinary · Zod**
 
-A REST API for task management with account security and user-owned task workflows.
+A legal assistance platform backend connecting clients with lawyers — **48+ REST endpoints** across 9 modules.
 
-- Email verification and password-reset flows
-- JWT authentication and ownership-protected CRUD operations
-- Pagination, status filtering, and request validation
-- Layered architecture separating routes, controllers, services, repositories, and models
+- Role-based JWT authentication (User / Lawyer / Admin)
+- Consultation lifecycle (pending → accepted → completed)
+- OTP-based email verification and password reset
+- Legal templates, document generation, Cloudinary file uploads
+- Deployed serverless on Vercel
 
 <p>
-  <a href="https://github.com/mohamedelbeek55/ToDo_Bakend-typeScript-"><img src="https://img.shields.io/badge/Source%20Code-181717?style=flat-square&logo=github&logoColor=white" alt="Source code" /></a>
+  <a href="https://github.com/mohamedelbeek55/Graduation-Backend2"><img src="https://img.shields.io/badge/Backend%20Repo-181717?style=flat-square&logo=github&logoColor=white" alt="Backend Repo" /></a>
+  <a href="https://github.com/mohamedelbeek55/lexaguide-frontend"><img src="https://img.shields.io/badge/Frontend%20Repo-181717?style=flat-square&logo=github&logoColor=white" alt="Frontend Repo" /></a>
 </p>
 
-**Stack:** Node.js · Express 5 · TypeScript · MongoDB · Mongoose · Zod · JWT
+---
+
+### 🎨 04 — More Projects
+
+<table>
+  <tr>
+    <td width="50%">
+      <h4>🌐 Personal Portfolio</h4>
+      <p><b>Next.js · React · Tailwind CSS</b></p>
+      <p>Responsive portfolio showcasing projects with downloadable CV.</p>
+      <a href="https://portfolio-alpha-liard-14.vercel.app/">Live Site</a>
+    </td>
+    <td width="50%">
+      <h4>💻 Tech E-Commerce (MVC)</h4>
+      <p><b>ASP.NET MVC · C# · SQL Server</b></p>
+      <p>MVC web app with database-backed CRUD and authentication.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h4>✅ ToDo API</h4>
+      <p><b>Node.js · Express 5 · TypeScript · MongoDB</b></p>
+      <p>REST API with JWT auth, email verification, pagination, and layered architecture.</p>
+      <a href="https://github.com/mohamedelbeek55/ToDo_Bakend-typeScript-">Source Code</a>
+    </td>
+    <td width="50%">
+      <h4>🎯 Minimal Be Creative</h4>
+      <p><b>HTML5 · CSS3 · JavaScript</b></p>
+      <p>Responsive client website with animated sections and sliders.</p>
+      <a href="https://minimal1.vercel.app/">Live Site</a>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -110,24 +173,43 @@ A REST API for task management with account security and user-owned task workflo
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=mohamedelbeek55&show_icons=true&hide_border=true&bg_color=0B0B0B&title_color=C6F000&text_color=E5E7EB&icon_color=C6F000&include_all_commits=true" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohamedelbeek55&layout=compact&hide_border=true&bg_color=0B0B0B&title_color=C6F000&text_color=E5E7EB" alt="Most used languages" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=mohamedelbeek55&show_icons=true&hide_border=true&bg_color=0B0B0B&title_color=C6F000&text_color=E5E7EB&icon_color=C6F000&include_all_commits=true" alt="GitHub statistics" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohamedelbeek55&layout=compact&hide_border=true&bg_color=0B0B0B&title_color=C6F000&text_color=E5E7EB" alt="Most used languages" />
 
 <img width="70%" src="https://streak-stats.demolab.com?user=mohamedelbeek55&theme=dark&hide_border=true&background=0B0B0B&ring=C6F000&fire=C6F000&currStreakLabel=C6F000&sideLabels=E5E7EB&dates=9CA3AF" alt="GitHub contribution streak" />
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mohamedelbeek55&bg_color=0B0B0B&color=E5E7EB&line=C6F000&point=C6F000&area=true&area_color=C6F000&hide_border=true" alt="Contribution graph" />
 
 </div>
 
 ---
 
-## `> find_me`
+## `> education`
+
+🎓 **B.Sc. in Information Technology** — Sinai University  
+📅 Graduated: June 2026 | GPA: **3.09 / 4.0** (Very Good)  
+📚 **Relevant Coursework:** ASP.NET MVC, OOP, Database Systems, JavaScript, Python, C++  
+🏋️ **Training:** ITI Advanced Front-End Development with Angular (1 month) · Backend (Node.js, Express, MongoDB, JWT)
+
+---
+
+## `> connect_with_me`
 
 <div align="center">
 
-<a href="https://github.com/mohamedelbeek55">GitHub</a> ·
-<a href="https://portfolio-alpha-liard-14.vercel.app/">Portfolio</a>
+<a href="mailto:mohamed.elbeek88@gmail.com"><img src="https://img.shields.io/badge/Gmail-mohamed.elbeek88-1E1E1E?style=for-the-badge&logo=gmail&logoColor=C6F000" alt="Gmail" /></a>
+<a href="https://www.linkedin.com/in/mohamed-elbeek-9b81a230b/"><img src="https://img.shields.io/badge/LinkedIn-Mohamed%20Elbeek-1E1E1E?style=for-the-badge&logo=linkedin&logoColor=C6F000" alt="LinkedIn" /></a>
+<a href="https://github.com/mohamedelbeek55"><img src="https://img.shields.io/badge/GitHub-mohamedelbeek55-1E1E1E?style=for-the-badge&logo=github&logoColor=C6F000" alt="GitHub" /></a>
+<a href="https://portfolio-alpha-liard-14.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit%20Now-1E1E1E?style=for-the-badge&logo=vercel&logoColor=C6F000" alt="Portfolio" /></a>
 
 </div>
 
+<br>
+
 <div align="center">
-  <sub>Building thoughtfully. Improving continuously.</sub>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0B0B,100:1E1E1E&height=120&section=footer&fontSize=0" width="100%" alt="Footer" />
+</div>
+
+<div align="center">
+  <sub>⚡ Building full-stack applications. Shipping features. Growing every day.</sub>
 </div>

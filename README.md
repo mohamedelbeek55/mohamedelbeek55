@@ -173,14 +173,12 @@ A legal assistance platform backend connecting clients with lawyers — **48+ RE
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-sigma-five.vercel.app/api?username=mohamedelbeek55&show_icons=true&hide_border=true&bg_color=0B0B0B&title_color=C6F000&text_color=E5E7EB&icon_color=C6F000&include_all_commits=true&cache_seconds=86400" />
-  <img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api?username=mohamedelbeek55&show_icons=true&hide_border=true&bg_color=0B0B0B&title_color=C6F000&text_color=E5E7EB&icon_color=C6F000&include_all_commits=true&cache_seconds=86400" alt="GitHub statistics" />
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=mohamedelbeek55&layout=compact&hide_border=true&bg_color=0B0B0B&title_color=C6F000&text_color=E5E7EB&cache_seconds=86400" />
-  <img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=mohamedelbeek55&layout=compact&hide_border=true&bg_color=0B0B0B&title_color=C6F000&text_color=E5E7EB&cache_seconds=86400" alt="Most used languages" />
-</picture>
+<img src="https://komarev.com/ghpvc/?username=mohamedelbeek55&label=PROFILE+VIEWS&color=C6F000&labelColor=0B0B0B&style=for-the-badge" alt="Profile views" />
+
+<br><br>
+
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mohamedelbeek55&theme=github_dark" alt="GitHub statistics" />
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mohamedelbeek55&theme=github_dark" alt="Most used languages" />
 
 <br>
 
@@ -188,7 +186,15 @@ A legal assistance platform backend connecting clients with lawyers — **48+ RE
 
 <br>
 
-<img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mohamedelbeek55&theme=github_dark" alt="Contribution graph" />
+<img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mohamedelbeek55&theme=github_dark" alt="Profile details" />
+
+<br>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=mohamedelbeek55&bg_color=0B0B0B&color=C6F000&line=C6F000&point=FFFFFF&area=true&area_color=C6F000&hide_border=true" alt="Contribution activity graph" />
+
+<br>
+
+<img width="95%" src="https://raw.githubusercontent.com/mohamedelbeek55/mohamedelbeek55/output/github-snake-dark.svg" alt="Contribution snake" />
 
 </div>
 

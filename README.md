@@ -16,7 +16,7 @@
   <a href="mailto:mohamed.elbeek88@gmail.com"><img src="https://img.shields.io/badge/Email-mohamed.elbeek88-1E1E1E?style=for-the-badge&logo=gmail&logoColor=C6F000" alt="Email" /></a>
   <a href="https://www.linkedin.com/in/mohamed-elbeek-9b81a230b/"><img src="https://img.shields.io/badge/LinkedIn-Mohamed%20Elbeek-1E1E1E?style=for-the-badge&logo=linkedin&logoColor=C6F000" alt="LinkedIn" /></a>
   <a href="https://github.com/mohamedelbeek55"><img src="https://img.shields.io/badge/GitHub-mohamedelbeek55-1E1E1E?style=for-the-badge&logo=github&logoColor=C6F000" alt="GitHub" /></a>
-  <a href="https://portfolio-alpha-liard-14.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-1E1E1E?style=for-the-badge&logo=vercel&logoColor=C6F000" alt="Portfolio" /></a>
+  <a href="https://mohamed-elbeek.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-1E1E1E?style=for-the-badge&logo=vercel&logoColor=C6F000" alt="Portfolio" /></a>
 </p>
 
 <img src="https://img.shields.io/badge/Open%20to-Full%20Stack%20Developer%20Roles-1E1E1E?style=for-the-badge&labelColor=0B0B0B&color=C6F000" alt="Open to Full Stack Developer roles" />
@@ -143,7 +143,7 @@ A legal assistance platform backend connecting clients with lawyers — **48+ RE
       <h4>🌐 Personal Portfolio</h4>
       <p><b>Next.js · React · Tailwind CSS</b></p>
       <p>Responsive portfolio showcasing projects with downloadable CV.</p>
-      <a href="https://portfolio-alpha-liard-14.vercel.app/">Live Site</a>
+      <a href="https://mohamed-elbeek.vercel.app/">Live Site</a>
     </td>
     <td width="50%">
       <h4>💻 Tech E-Commerce (MVC)</h4>
@@ -216,7 +216,7 @@ A legal assistance platform backend connecting clients with lawyers — **48+ RE
 <a href="mailto:mohamed.elbeek88@gmail.com"><img src="https://img.shields.io/badge/Gmail-mohamed.elbeek88-1E1E1E?style=for-the-badge&logo=gmail&logoColor=C6F000" alt="Gmail" /></a>
 <a href="https://www.linkedin.com/in/mohamed-elbeek-9b81a230b/"><img src="https://img.shields.io/badge/LinkedIn-Mohamed%20Elbeek-1E1E1E?style=for-the-badge&logo=linkedin&logoColor=C6F000" alt="LinkedIn" /></a>
 <a href="https://github.com/mohamedelbeek55"><img src="https://img.shields.io/badge/GitHub-mohamedelbeek55-1E1E1E?style=for-the-badge&logo=github&logoColor=C6F000" alt="GitHub" /></a>
-<a href="https://portfolio-alpha-liard-14.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit%20Now-1E1E1E?style=for-the-badge&logo=vercel&logoColor=C6F000" alt="Portfolio" /></a>
+<a href="https://mohamed-elbeek.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit%20Now-1E1E1E?style=for-the-badge&logo=vercel&logoColor=C6F000" alt="Portfolio" /></a>
 
 </div>
 
